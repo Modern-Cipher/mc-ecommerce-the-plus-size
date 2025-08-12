@@ -1,0 +1,24 @@
+/* --- CONTACT SECTION STYLES --- */
+
+/* Initial state of the animated elements (hidden and off-screen) */
+.contact-animate-left,
+.contact-animate-right {
+    opacity: 0;
+    transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+                transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.contact-animate-left {
+    transform: translateX(-100px);
+}
+
+.contact-animate-right {
+    transform: translateX(100px);
+}
+
+/* Final state when the elements are visible (in their proper place) */
+.contact-animate-left.is-visible,
+.contact-animate-right.is-visible {
+    opacity: 1;
+    transform: translateX(0);
+}

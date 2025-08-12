@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Plus Size - Luxury Undergarments</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D988B9',
+                        secondary: '#B95385',
+                        accent: '#FACBEA',
+                        'bg-light': '#FFF8FB',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="assets/css/about.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/products.css">
+    <link rel="stylesheet" href="assets/css/cart.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-bg-light text-gray-800 font-sans">
+
+    <header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" id="brand-logo" class="font-serif text-2xl md:text-3xl font-bold text-white z-50">
+                The Plu<span class="relative">s<span id="logo-plus" class="absolute -top-3 -right-2 text-2xl font-bold rotate-12 text-white">+</span></span> Size
+            </a>
+            <ul class="hidden md:flex items-center space-x-8 font-medium text-white">
+                <li><a href="#home" class="nav-link-item">Home</a></li>
+                <li><a href="#products" class="nav-link-item">Products</a></li>
+                <li><a href="#about" class="nav-link-item">About Us</a></li>
+                <li><a href="#contact" class="nav-link-item">Contact</a></li>
+            </ul>
+            <div class="flex items-center space-x-4">
+                <a href="#" id="cart-icon" class="relative text-white z-50">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    <span id="cart-count" class="absolute -top-2 -right-2 bg-primary text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </a>
+                <button id="hamburger-btn" class="md:hidden text-white z-50">
+                    <svg class="w-7 h-7" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/><line id="burger-line-1" x1="4" y1="6" x2="20" y2="6" /><line id="burger-line-2" x1="4" y1="12" x2="20" y2="12" /><line id="burger-line-3" x1="4" y1="18" x2="20" y2="18" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <div id="mobile-menu" class="fixed top-0 right-0 h-full w-4/5 max-w-sm bg-white/90 backdrop-blur-xl z-40 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <ul class="h-full flex flex-col pt-28 pl-10 space-y-8">
+             <li><a href="#home" class="mobile-link flex items-center gap-x-4 text-secondary font-semibold text-xl"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg><span>Home</span></a></li>
+             <li><a href="#products" class="mobile-link flex items-center gap-x-4 text-secondary font-semibold text-xl"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg><span>Products</span></a></li>
+             <li><a href="#about" class="mobile-link flex items-center gap-x-4 text-secondary font-semibold text-xl"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span>About Us</span></a></li>
+             <li><a href="#contact" class="mobile-link flex items-center gap-x-4 text-secondary font-semibold text-xl"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg><span>Contact</span></a></li>
+        </ul>
+        <div class="absolute bottom-10 left-0 w-full px-10"><a href="#products" class="w-full block text-center bg-primary text-white font-bold py-3 px-8 rounded-full hover:bg-secondary transition-colors">Shop Now</a></div>
+    </div>
+
+    <main>
+        <section id="home" class="relative h-screen w-full flex items-center justify-center bg-gradient-to-t from-accent to-primary">
+            <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-5 items-center gap-8 w-full h-full"><div class="hero-text md:col-span-3 text-white text-center md:text-left"><h1 class="font-serif text-5xl md:text-7xl font-bold leading-tight">Elegance in Every Curve</h1><p class="mt-4 text-lg md:text-xl max-w-lg mx-auto md:mx-0">Discover designer undergarments that celebrate you, crafted for comfort and confidence.</p><a href="#products" class="mt-8 inline-block bg-secondary text-white font-bold py-3 px-8 rounded-full hover:bg-primary transition-all transform hover:scale-105">Shop The Collection</a></div><div class="hero-image-container md:col-span-2 flex items-center justify-center"><img src="assets/images/bra-model.png" alt="Model wearing a pink bra" class="hero-image"></div></div><div class="wave-container"><svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave-desktop" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" /><path id="gentle-wave-mobile" d="M-160 44c70 0 118-25 188-25s118 25 188 25 118-25 188-25 118 25 188 25 v44h-752z" /></defs><g class="parallax"><use class="wave-desktop" xlink:href="#gentle-wave-desktop" x="48" y="0" fill="rgba(185, 83, 133, 0.3)" /><use class="wave-desktop" xlink:href="#gentle-wave-desktop" x="48" y="3" fill="rgba(217, 136, 185, 0.4)" /><use class="wave-desktop" xlink:href="#gentle-wave-desktop" x="48" y="5" fill="rgba(250, 203, 234, 0.5)" /><use class="wave-desktop" xlink:href="#gentle-wave-desktop" x="48" y="7" fill="rgba(255, 255, 255, 0.7)" /><use class="wave-mobile" xlink:href="#gentle-wave-mobile" x="48" y="0" fill="rgba(185, 83, 133, 0.3)" /><use class="wave-mobile" xlink:href="#gentle-wave-mobile" x="48" y="3" fill="rgba(217, 136, 185, 0.4)" /><use class="wave-mobile" xlink:href="#gentle-wave-mobile" x="48" y="5" fill="rgba(250, 203, 234, 0.5)" /><use class="wave-mobile" xlink:href="#gentle-wave-mobile" x="48" y="7" fill="rgba(255, 255, 255, 0.7)" /></g></svg></div>
+        </section>
+
+        <section id="products" class="py-20">
+             <div class="container mx-auto px-6">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-secondary text-center mb-12">Our Best Sellers</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="product-card bg-white rounded-lg shadow-lg overflow-hidden group" data-id="P001" data-name="Rose Lace Bra" data-price="1250.00" data-img-src="assets/images/bra-model.png" data-colors='{"Rose":"#D988B9", "White":"#FFFFFF", "Black":"#000000"}' data-sizes='["S", "M", "L", "XL"]'><div class="image-container overflow-hidden"><img src="assets/images/bra-model.png" alt="Rose Lace Bra"></div><div class="p-6 text-center"><h3 class="text-xl font-semibold mb-2">Rose Lace Bra</h3><p class="text-primary font-bold mb-4">₱1,250.00</p><button class="open-modal-btn w-full bg-primary text-white py-2 rounded-full font-bold hover:bg-secondary transition-colors">Add to Cart</button></div></div>
+                    <div class="product-card bg-white rounded-lg shadow-lg overflow-hidden group" data-id="P002" data-name="Comfort Fit Panty" data-price="800.00" data-img-src="assets/images/bra-model.png" data-colors='{"Nude":"#E3BC9A", "Pink":"#FACBEA", "Gray":"#808080"}' data-sizes='["M", "L", "XL", "2XL"]'><div class="image-container overflow-hidden"><img src="assets/images/bra-model.png" alt="Comfort Fit Panty"></div><div class="p-6 text-center"><h3 class="text-xl font-semibold mb-2">Comfort Fit Panty</h3><p class="text-primary font-bold mb-4">₱800.00</p><button class="open-modal-btn w-full bg-primary text-white py-2 rounded-full font-bold hover:bg-secondary transition-colors">Add to Cart</button></div></div>
+                    <div class="product-card bg-white rounded-lg shadow-lg overflow-hidden group" data-id="P003" data-name="Silk Chemise" data-price="2100.00" data-img-src="" data-colors='{"Ruby Red":"#9B111E", "Champagne":"#F7E7CE"}' data-sizes='["S", "M", "L"]'><div class="image-container overflow-hidden"><img src="" alt="Silk Chemise"></div><div class="p-6 text-center"><h3 class="text-xl font-semibold mb-2">Silk Chemise</h3><p class="text-primary font-bold mb-4">₱2,100.00</p><button class="open-modal-btn w-full bg-primary text-white py-2 rounded-full font-bold hover:bg-secondary transition-colors">Add to Cart</button></div></div>
+                    <div class="product-card bg-white rounded-lg shadow-lg overflow-hidden group" data-id="P004" data-name="Seamless Body Suit" data-price="2500.00" data-img-src="assets/images/bra-model.png" data-colors='{"Beige":"#F5F5DC", "Black":"#000000"}' data-sizes='["M", "L", "XL"]'><div class="image-container overflow-hidden"><img src="assets/images/bra-model.png" alt="Seamless Body Suit"></div><div class="p-6 text-center"><h3 class="text-xl font-semibold mb-2">Seamless Body Suit</h3><p class="text-primary font-bold mb-4">₱2,500.00</p><button class="open-modal-btn w-full bg-primary text-white py-2 rounded-full font-bold hover:bg-secondary transition-colors">Add to Cart</button></div></div>
+                </div>
+                <div class="text-center mt-12">
+                    <button id="open-shop-more-btn" class="inline-block bg-secondary text-white font-bold py-3 px-10 rounded-full hover:bg-primary transition-colors text-lg">
+                        Shop More Products
+                    </button>
+                </div>
+             </div>
+        </section>
+
+        <section id="about" class="bg-white min-h-screen flex items-center py-20 overflow-x-hidden">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="about-animate-left rounded-lg overflow-hidden shadow-2xl"><img src="assets/images/about-us.png" alt="The Plus Size brand mood image" class="w-full h-full object-cover"></div>
+                <div class="about-animate-right"><h2 class="font-serif text-4xl md:text-5xl font-bold text-secondary mb-6">Celebrating Every Body</h2><p class="mb-4 text-gray-600 leading-relaxed">Founded on August 12, 2025, in the heart of San Miguel, Bulacan, The Plus Size was born from a simple idea: that every woman deserves lingerie that is both beautiful and blissfully comfortable.</p><p class="text-gray-600 leading-relaxed">We are dedicated to crafting high-quality undergarments that celebrate, not hide, your natural curves. Our commitment is to quality, inclusivity, and empowering you to feel like the best version of yourself, every single day.</p></div>
+            </div>
+        </section>
+        
+        <section id="contact" class="min-h-screen flex items-center py-20 bg-bg-light overflow-x-hidden">
+            <div class="container mx-auto px-6">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-secondary text-center mb-12">Get In Touch</h2>
+                <div class="max-w-6xl mx-auto grid md:grid-cols-2 bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="p-8 md:p-12 contact-animate-left">
+                        <h3 class="text-2xl font-bold text-secondary mb-6">Contact Information</h3>
+                        <ul class="space-y-6 text-gray-600">
+                            <li class="flex items-start"><svg class="w-6 h-6 mr-4 mt-1 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg><div><strong class="text-gray-800">Address</strong><br>San Miguel, Bulacan, Philippines 3011</div></li>
+                            <li class="flex items-start"><svg class="w-6 h-6 mr-4 mt-1 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg><div><strong class="text-gray-800">Phone</strong><br>+63 (912) 345 6789</div></li>
+                            <li class="flex items-start"><svg class="w-6 h-6 mr-4 mt-1 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg><div><strong class="text-gray-800">Email</strong><br><a href="mailto:hello@theplussize.com" class="hover:text-primary">hello@theplussize.com</a></div></li>
+                        </ul>
+                        <hr class="my-8 border-gray-200">
+                        <h3 class="text-2xl font-bold text-secondary mb-6">Send us a Message</h3>
+                        <form action="#" method="POST" class="space-y-4">
+                            <div><input type="text" name="name" placeholder="Your Name" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"></div>
+                            <div><input type="email" name="email" placeholder="Your Email" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"></div>
+                            <div><textarea name="message" rows="5" placeholder="Your Message" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"></textarea></div>
+                            <div><button type="submit" class="w-full bg-primary text-white font-bold py-3 px-6 rounded-md hover:bg-secondary transition-colors">Send Message</button></div>
+                        </form>
+                    </div>
+                    <div class="md:block hidden contact-animate-right">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61533.51532483832!2d120.9416486486328!3d15.143224900000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397005a761a2d5f%3A0x235925032f256a42!2sSan%20Miguel%2C%20Bulacan!5e0!3m2!1sen!2sph!4v1660295484888!5m2!1sen!2sph0" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+ <footer class="bg-white">
+        <div class="container mx-auto py-12 px-6 flex flex-col items-center text-center">
+            <a href="#home" class="font-serif text-3xl font-bold text-secondary mb-4">
+                The Plu<span class="relative">s<span class="absolute -top-3 -right-2 text-2xl font-bold rotate-12 text-primary">+</span></span> Size
+            </a>
+            <p class="max-w-md text-gray-500 mb-6">
+                Elegance in Every Curve. Quality lingerie from San Miguel, Bulacan, crafted for comfort and confidence since 2025.
+            </p>
+            <ul class="flex items-center space-x-6 md:space-x-8 mb-8 text-gray-600 font-medium">
+                <li><a href="#home" class="hover:text-primary transition-colors">Home</a></li>
+                <li><a href="#products" class="hover:text-primary transition-colors">Products</a></li>
+                <li><a href="#about" class="hover:text-primary transition-colors">About Us</a></li>
+                <li><a href="#contact" class="hover:text-primary transition-colors">Contact</a></li>
+            </ul>
+            <div class="flex items-center space-x-6 social-icons mb-8">
+                <a data-link-id="facebook" aria-label="Facebook" title="Facebook"><i class="ri-facebook-box-fill"></i></a>
+                <a data-link-id="messenger" aria-label="Messenger" title="Messenger"><i class="ri-messenger-fill"></i></a>
+                <a data-link-id="gmail" aria-label="Gmail" title="Gmail"><i class="ri-mail-line"></i></a>
+                <a data-link-id="website" aria-label="Website" title="Website"><i class="ri-global-line"></i></a>
+            </div>
+            <div class="border-t border-gray-200 pt-8 w-full">
+                <p>© 2025 The Plu⁺s Size. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="product-modal" class="product-modal-overlay"><div class="product-modal-container"><button id="modal-close-btn" class="modal-close-btn">×</button><div class="modal-content"><div class="modal-image-container"><img id="modal-product-img" src="" alt="Product Image"></div><div class="modal-details-container"><h2 id="modal-product-name" class="font-serif text-3xl font-bold text-secondary">Product Name</h2><p id="modal-product-price" class="text-2xl text-primary font-bold my-4">₱0.00</p><form id="modal-form"><div class="option-group"><label class="option-label">Color:</label><div id="modal-color-options" class="flex items-center gap-3"></div></div><div class="option-group"><label class="option-label">Size:</label><div id="modal-size-options" class="flex items-center flex-wrap gap-2"></div></div><div class="option-group"><label class="option-label">Quantity:</label><div class="quantity-selector"><button type="button" class="quantity-btn" data-action="decrement">-</button><input type="number" id="modal-quantity" value="1" min="1" class="quantity-input"><button type="button" class="quantity-btn" data-action="increment">+</button></div></div><button type="submit" class="w-full mt-6 bg-primary text-white font-bold py-3 px-8 rounded-full hover:bg-secondary transition-colors">Confirm & Add to Cart</button></form></div></div></div></div>
+    <div id="shop-more-modal" class="product-modal-overlay"><div class="shop-more-modal-container"><button id="shop-more-close-btn" class="modal-close-btn">×</button><div class="shop-more-header"><h2 class="font-serif text-4xl md:text-5xl font-bold text-secondary text-center mb-6">Explore Our Full Collection</h2><div class="max-w-xl mx-auto"><input type="search" id="search-bar" placeholder="Search for products..." class="w-full px-5 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-primary"></div></div><div class="shop-more-content"><div id="all-products-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8"></div></div></div></div>
+    <div id="cart-sidebar" class="cart-sidebar"><div class="cart-header"><h3 class="font-serif text-2xl font-bold text-secondary">Your Cart</h3><button id="cart-close-btn" class="cart-close-btn">×</button></div><div id="cart-items-container" class="cart-items-container"><p class="cart-empty-msg">Your cart is currently empty.</p></div><div class="cart-footer"><div class="cart-subtotal"><span>Subtotal:</span><span id="cart-subtotal-price">₱0.00</span></div><button class="cart-checkout-btn">Proceed to Checkout</button></div></div>
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <ul id="shared-dropdown-options" class="custom-select-options"></ul>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/products.js" defer></script>
+    <script src="assets/js/all-products.js" defer></script>
+    <script src="assets/js/about.js" defer></script>
+    <script src="assets/js/contact.js" defer></script>
+    <script src="assets/js/footer.js" defer></script>
+</body>
+</html>

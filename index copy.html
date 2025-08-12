@@ -1,0 +1,175 @@
+<!--
+  File: index.html
+  Description: The main HTML file that provides the structure for the SPA.
+  It links to the external CSS and JavaScript files.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Plus Size | The shop of over size</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+    <!-- Header Section -->
+    <header class="sticky top-0 bg-white shadow-lg z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="#home" class="flex items-center text-rose-500 hover:text-rose-600 transition-colors">
+                    <span data-lucide="user" class="w-8 h-8 mr-2"></span>
+                    <span class="font-extrabold text-2xl tracking-wider">The Plus Size</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-6">
+                <ul class="flex space-x-6" id="nav-links">
+                    <li>
+                        <button onclick="navigateTo('home')" class="nav-link-btn flex items-center font-medium text-lg px-4 py-2 rounded-full transition-colors text-slate-700 hover:text-white hover:bg-rose-400" data-page="home">
+                            <span data-lucide="home" class="w-5 h-5 mr-2"></span> Home
+                        </button>
+                    </li>
+                    <li>
+                        <button onclick="navigateTo('products')" class="nav-link-btn flex items-center font-medium text-lg px-4 py-2 rounded-full transition-colors text-slate-700 hover:text-white hover:bg-rose-400" data-page="products">
+                            <span data-lucide="shirt" class="w-5 h-5 mr-2"></span> Products
+                        </button>
+                    </li>
+                    <li>
+                        <button onclick="navigateTo('about')" class="nav-link-btn flex items-center font-medium text-lg px-4 py-2 rounded-full transition-colors text-slate-700 hover:text-white hover:bg-rose-400" data-page="about">
+                            <span data-lucide="info" class="w-5 h-5 mr-2"></span> About Us
+                        </button>
+                    </li>
+                </ul>
+                <button class="relative p-2 text-slate-700 rounded-full hover:bg-slate-100 transition-colors">
+                    <span data-lucide="shopping-cart" class="w-6 h-6"></span>
+                    <span class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-red-100 bg-red-600 rounded-full transform translate-x-1/2 -translate-y-1/2">0</span>
+                </button>
+            </nav>
+
+            <!-- Mobile Navigation -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="p-2 text-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-slate-300">
+                    <span data-lucide="menu" class="w-6 h-6"></span>
+                </button>
+                <button class="relative ml-4 p-2 text-slate-700 rounded-full hover:bg-slate-100 transition-colors">
+                    <span data-lucide="shopping-cart" class="w-6 h-6"></span>
+                    <span class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-red-100 bg-red-600 rounded-full transform translate-x-1/2 -translate-y-1/2">0</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu-dropdown" class="hidden md:hidden bg-white shadow-inner p-4 transition-all duration-300 ease-in-out">
+            <ul class="flex flex-col space-y-2">
+                <li>
+                    <button onclick="navigateTo('home')" class="mobile-nav-link-btn w-full flex items-center px-4 py-3 text-lg rounded-lg transition-colors text-slate-700 hover:bg-slate-100" data-page="home">
+                        <span data-lucide="home" class="w-5 h-5 mr-2"></span> Home
+                    </button>
+                </li>
+                <li>
+                    <button onclick="navigateTo('products')" class="mobile-nav-link-btn w-full flex items-center px-4 py-3 text-lg rounded-lg transition-colors text-slate-700 hover:bg-slate-100" data-page="products">
+                        <span data-lucide="shirt" class="w-5 h-5 mr-2"></span> Products
+                    </button>
+                </li>
+                <li>
+                    <button onclick="navigateTo('about')" class="mobile-nav-link-btn w-full flex items-center px-4 py-3 text-lg rounded-lg transition-colors text-slate-700 hover:bg-slate-100" data-page="about">
+                        <span data-lucide="info" class="w-5 h-5 mr-2"></span> About Us
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="flex-grow">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <main class="container mx-auto px-4 py-8">
+                <!-- Hero Section -->
+                <div class="relative bg-cover bg-center bg-no-repeat rounded-3xl shadow-xl overflow-hidden mb-12 p-8 sm:p-16 md:p-24" id="hero-section">
+                    <div class="absolute inset-0 bg-black opacity-30 rounded-3xl"></div>
+                    <div class="relative text-white max-w-lg">
+                        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 leading-tight">
+                            Designer Women Undergarment at Great Deals
+                        </h1>
+                        <p class="text-xl sm:text-2xl font-light mb-6">
+                            The shop of over size
+                        </p>
+                        <button onclick="navigateTo('products')" class="bg-rose-500 text-white text-lg sm:text-xl font-bold px-8 py-4 rounded-full shadow-lg hover:bg-rose-600 transition-colors duration-300">
+                            Shop Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Featured Products Section -->
+                <section class="mb-12">
+                    <h2 class="text-4xl font-bold text-center text-slate-800 mb-8">Featured Products</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" id="featured-products">
+                        <!-- Product cards will be injected here by JS -->
+                    </div>
+                </section>
+
+                <!-- Another Section for Categories or Info -->
+                <section class="bg-rose-50 rounded-2xl p-8 shadow-inner">
+                    <h3 class="text-3xl font-bold text-center text-slate-800 mb-6">Why Choose Us?</h3>
+                    <p class="text-center text-lg text-slate-600 max-w-2xl mx-auto">
+                        We specialize in providing high-quality, comfortable, and stylish bras for all plus-size women. Our mission is to empower you to feel confident and beautiful every day.
+                    </p>
+                </section>
+            </main>
+        </section>
+
+        <!-- Products Page -->
+        <section id="products" class="page">
+            <main class="container mx-auto px-4 py-8">
+                <h1 class="text-4xl font-bold text-center text-slate-800 mb-12">Our Products</h1>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8" id="all-products">
+                    <!-- Product cards will be injected here by JS -->
+                </div>
+            </main>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <main class="container mx-auto px-4 py-8">
+                <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl p-8 sm:p-12">
+                    <h1 class="text-4xl font-bold text-center text-slate-800 mb-8">About The Plus Size</h1>
+                    <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                        The Plus Size is your one-stop shop for premium oversize bras that don't compromise on style or comfort. We believe every woman deserves to find the perfect fit, and our carefully curated collection is designed to provide just that. Our products are made with high-quality materials, ensuring durability, support, and a flattering silhouette for all body types.
+                    </p>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        Our journey began with a simple mission: to revolutionize the lingerie shopping experience for plus-size women. We understand the challenges of finding bras that are both functional and fashionable, and we've dedicated ourselves to creating a platform that celebrates all shapes and sizes.
+                    </p>
+                    <p class="text-lg text-slate-600 mt-6 leading-relaxed">
+                        Thank you for choosing The Plus Size. We are committed to helping you feel confident, comfortable, and beautiful every single day.
+                    </p>
+                </div>
+            </main>
+        </section>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="bg-rose-500 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-2">The Plus Size</h3>
+            <p class="text-lg">The shop of over size</p>
+            <div class="mt-4 text-sm">
+                &copy; <span id="current-year"></span> The Plus Size. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

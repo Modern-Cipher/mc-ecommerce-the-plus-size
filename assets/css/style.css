@@ -1,0 +1,185 @@
+/* --- General Body and Wave Settings --- */
+body {
+    background-color: #FFF8FB; /* --bg-light */
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.3s;
+}
+
+/* Prevents scrolling when mobile menu is open */
+body.menu-open {
+    overflow: hidden;
+}
+
+/*
+--- NAVBAR STYLES ---
+*/
+
+/* 1. Desktop Nav Link Hover Effect (Underline) */
+.nav-link-item {
+    position: relative;
+    padding-bottom: 5px; /* Creates space for the line */
+    transition: color 0.3s ease;
+}
+
+.nav-link-item::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: white; /* Initial color for transparent header */
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.nav-link-item:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* Change underline color when header has a background */
+.scrolled .nav-link-item::after {
+    background-color: #B95385; /* --secondary color */
+}
+
+/* 2. Hamburger to X Icon Animation */
+#hamburger-btn line {
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    transform-origin: center;
+}
+
+#hamburger-btn.is-open #burger-line-1 {
+    transform: translateY(6px) rotate(45deg);
+}
+
+#hamburger-btn.is-open #burger-line-2 {
+    opacity: 0;
+}
+
+#hamburger-btn.is-open #burger-line-3 {
+    transform: translateY(-6px) rotate(-45deg);
+}
+
+/* 3. Mobile Menu Sidebar (controlled by JS) */
+#mobile-menu.is-open {
+    transform: translateX(0);
+}
+
+
+/* --- Fix for the Wave and Smooth Transition --- */
+.wave-container {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%); /* Center the wave */
+    width: 100vw; /* Full width of screen */
+    height: 35vh;
+    z-index: 15;
+}
+
+.waves {
+    position: relative;
+    width: 100%;
+    height: 35vh;
+    min-height: 220px;
+}
+
+/* --- Adjust Wave to be Smoother --- */
+.wave-mobile { display: none; }
+.wave-desktop { display: block; }
+
+.parallax > use {
+    animation: move-forever 25s linear infinite;
+}
+.parallax > use:nth-child(1) { animation-delay: -2s; animation-duration: 10s; }
+.parallax > use:nth-child(2) { animation-delay: -3s; animation-duration: 15s; }
+.parallax > use:nth-child(3) { animation-delay: -4s; animation-duration: 20s; }
+.parallax > use:nth-child(4) { animation-delay: -5s; animation-duration: 25s; }
+
+@keyframes move-forever {
+    0% { transform: translate3d(-90px,0,0); }
+    100% { transform: translate3d(85px,0,0); }
+}
+
+/* --- Hero Section --- */
+.hero-text {
+    position: relative;
+    z-index: 20;
+    text-align: center;
+}
+
+.hero-image-container {
+    position: relative;
+    z-index: 10;
+}
+
+#home::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 15vh; /* Reduced height for smooth transition */
+    background: linear-gradient(to top, #FFF8FB, transparent);
+    z-index: 18;
+}
+
+.hero-image {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 5%, black 25%, black 75%, transparent 95%);
+    mask-image: linear-gradient(to bottom, transparent 5%, black 25%, black 75%, transparent 95%);
+}
+
+#home .container {
+    padding-top: 5rem;
+    padding-bottom: 8rem;
+}
+
+/* --- Mobile Specific Fix --- */
+@media (max-width: 768px) {
+    .wave-container {
+        width: 100vw;
+        left: 50%;
+        transform: translateX(-50%);
+        position: absolute;
+        bottom: 0;
+        z-index: 15;
+    }
+
+    .waves {
+        height: 35vh;
+        min-height: 220px;
+    }
+
+    .hero-text {
+        order: 2; 
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-image-container {
+        display: block;
+        margin-bottom: -2rem;
+        width: 100%;
+        max-width: 350px;
+        margin-left: auto;
+        margin-right: auto;
+        order: -1;
+    }
+
+    .hero-image {
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+    }
+
+    #home .container {
+        padding-top: 5rem;
+        padding-bottom: 30vh;
+    }
+
+    #home {
+        background: linear-gradient(to top, #FACBEA, #D988B9);
+    }
+}
